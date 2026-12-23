@@ -15,17 +15,17 @@
     "lint": "eslint ."
   },
   "dependencies": {
-    "@fastify/cookie": "11.1.5",
+    "@fastify/cookie": "11.1.6",
     "@fastify/formbody": "9.0.2",
     "@fastify/static": "10.1.12",
-    "fastify": "5.12.8",
-    "nodemailer": "10.6.6",
+    "fastify": "5.12.10",
+    "nodemailer": "10.6.7",
     "pino": "10.4.0",
     "qrcode-generator": "2.0.4"
   },
   "devDependencies": {
     "@eslint/js": "10.0.1",
-    "eslint": "10.16.0",
+    "eslint": "10.17.0",
     "globals": "17.15.0"
   }
 }
