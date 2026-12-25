@@ -13,7 +13,7 @@ Gift Draw keeps as little as it can, and erases it on its own a few weeks after 
 
 There are no accounts, no analytics and no outside resources on any page of the app: no fonts, scripts or images from other sites. Every page asks search engines not to index it.
 
-This documentation site is separate from the app. It counts visits with a self-hosted Matomo, without cookies; visitor addresses are stored shortened, and nothing of the app or its data is involved.
+This documentation site is separate from the app. It counts visits, time on page and what is searched for in these docs with a self-hosted Matomo, without cookies; visitor addresses are stored shortened, and nothing of the app or its data is involved.
 
 The logs never contain email addresses, links or wish text. Log lines about wishes and draws are written so that they cannot be combined to reveal who gives to whom.
 
