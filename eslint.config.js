@@ -14,4 +14,9 @@ export default [
     files: ['public/js/**/*.js'],
     languageOptions: { ecmaVersion: 2017, sourceType: 'script', globals: globals.browser },
   },
+  {
+    // Scripts the documentation site loads in the browser (extra_javascript in zensical.toml).
+    files: ['docs/javascripts/**/*.js'],
+    languageOptions: { ecmaVersion: 2017, sourceType: 'script', globals: globals.browser },
+  },
 ];
