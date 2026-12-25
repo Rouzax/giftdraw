@@ -38,8 +38,8 @@ suits any club, family or team.
 - Email is optional: with an SMTP server the app sends invitations,
   reminders and change notices; without one you share the links yourself.
 - Dutch (default) and English, chosen per participant.
-- No accounts, no analytics, no outside resources; each group is erased a
-  few weeks after its exchange.
+- The app has no accounts, no analytics and no outside resources; each
+  group is erased a few weeks after its exchange.
 
 ## Quick start
 

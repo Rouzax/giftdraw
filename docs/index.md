@@ -27,7 +27,7 @@ It was built for a yoga teacher with five groups of older students, so the parti
 - **Email is optional.** With a mail server the app sends the invitations and reminders. Without one, you share each link yourself, by message, QR code or printed card.
 - **Set up in one go.** An AI chat assistant can turn your description of the groups and people into a file that creates the whole event at once, and each event downloads as a template for next year.
 - **Dutch and English.** Each participant can switch language on their own page.
-- **Small and private.** One container, one database file, no accounts, no analytics, and the data of each group is erased a few weeks after the exchange.
+- **Small and private.** One container, one database file, and in the app no accounts and no analytics; the data of each group is erased a few weeks after the exchange.
 
 ## Where to start
 

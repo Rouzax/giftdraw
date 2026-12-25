@@ -11,7 +11,9 @@ Gift Draw keeps as little as it can, and erases it on its own a few weeks after 
 - The mail queue: which mail went to whom and whether it failed, with a short error code. Mail text is not stored; it is built when the mail is sent.
 - The event and group settings.
 
-There are no accounts, no analytics and no outside resources on any page: no fonts, scripts or images from other sites. Every page asks search engines not to index it.
+There are no accounts, no analytics and no outside resources on any page of the app: no fonts, scripts or images from other sites. Every page asks search engines not to index it.
+
+This documentation site is separate from the app. It counts visits with a self-hosted Matomo, without cookies; visitor addresses are stored shortened, and nothing of the app or its data is involved.
 
 The logs never contain email addresses, links or wish text. Log lines about wishes and draws are written so that they cannot be combined to reveal who gives to whom.
 
